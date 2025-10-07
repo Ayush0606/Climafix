@@ -1,0 +1,146 @@
+.gallery-section {
+  padding: 4rem 0;
+  background-color: var(--bg-primary);
+  transition: background-color 0.3s ease;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.gallery-item {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  text-align: center;
+  background-color: var(--bg-card);
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  box-shadow: 0 8px 24px var(--shadow-hover);
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+}
+
+.gallery-title {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.gallery-link {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--text-inverse);
+  padding: 0.8rem 2rem;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.gallery-link:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--shadow-hover);
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) {
+  .gallery-container {
+    padding: 0 1.5rem;
+    gap: 1.8rem;
+  }
+  
+  .gallery-item {
+    padding: 1.8rem;
+  }
+  
+  .gallery-section {
+    padding: 3rem 0;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 2rem 0;
+  }
+  
+  .gallery-container {
+    padding: 0 1rem;
+    gap: 1.5rem;
+  }
+  
+  .gallery-item {
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+  
+  .gallery-title {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .gallery-link {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+  .gallery-section {
+    padding: 1.5rem 0;
+  }
+  
+  .gallery-container {
+    padding: 0 0.5rem;
+    gap: 1rem;
+  }
+  
+  .gallery-item {
+    padding: 1.2rem;
+  }
+  
+  .gallery-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .gallery-link {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Large tablet/small desktop - 2 columns */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .gallery-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* Large desktop - 3 columns */
+@media (min-width: 1025px) {
+  .gallery-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  
+  .gallery-section {
+    padding: 5rem 0;
+  }
+}

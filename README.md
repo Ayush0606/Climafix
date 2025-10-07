@@ -1,8 +1,113 @@
-# Getting Started with Create React App
+# ClimaFix Summit Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive React.js clone of the ClimaFix Summit website featuring dark/light mode theming and mobile-first design.
 
-## Available Scripts
+## 🌟 Features
+
+### ✨ Core Functionality
+- **Responsive Design**: Mobile-first approach with optimized layouts for all device sizes
+- **Dark/Light Mode**: Complete theming system with automatic system preference detection
+- **Interactive Navigation**: Mobile hamburger menu with smooth animations
+- **Social Sharing**: Functional sharing buttons for Facebook, Twitter, LinkedIn, WhatsApp, and Email
+- **Gallery Sections**: Organized photo galleries for different years (2022, 2023, 2024)
+
+### 🎨 Design Features
+- **Modern UI**: Clean, professional design matching the original ClimaFix aesthetic
+- **Smooth Animations**: Hover effects, transitions, and micro-interactions
+- **Accessibility**: ARIA labels, keyboard navigation, and screen reader support
+- **Touch-Friendly**: Optimized button sizes and interactions for mobile devices
+
+### 🛠️ Technical Features
+- **React Context**: State management for theme switching
+- **CSS Variables**: Dynamic theming with CSS custom properties
+- **Grid Layout**: Responsive gallery layout using CSS Grid
+- **Local Storage**: Persistent theme preference storage
+- **Component Architecture**: Modular, reusable React components
+
+## 📱 Responsive Breakpoints
+
+- **Mobile**: 320px - 768px
+- **Tablet**: 769px - 1024px
+- **Desktop**: 1025px - 1399px
+- **Large Desktop**: 1400px+
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Ayush0606/Climafix.git
+   cd climafix-summit-clone
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+4. **Open your browser**
+   Navigate to `http://localhost:3000` to view the application
+
+### Building for Production
+
+```bash
+npm run build
+```
+
+This creates a `build` folder with optimized production files.
+
+## 🎯 Project Structure
+
+```
+src/
+├── components/
+│   ├── Header.js & Header.css          # Navigation with theme toggle
+│   ├── HeroSection.js & HeroSection.css # Main hero content
+│   ├── Gallery.js & Gallery.css        # Gallery sections
+│   ├── SocialShare.js & SocialShare.css # Social sharing buttons
+│   ├── Footer.js & Footer.css          # Footer component
+│   └── ThemeToggle.js & ThemeToggle.css # Theme switch button
+├── contexts/
+│   └── ThemeContext.js                 # Theme state management
+├── App.js & App.css                    # Main app component
+└── index.js & index.css                # App entry point
+```
+
+## 🌓 Theme System
+
+The application supports both light and dark modes with:
+
+- **Automatic Detection**: Respects user's system preference
+- **Manual Toggle**: Theme switcher in the header
+- **Persistent Storage**: Remembers user choice across sessions
+- **Smooth Transitions**: Animated theme changes
+- **Comprehensive Coverage**: All components adapt to theme changes
+
+### Theme Variables
+
+```css
+/* Light Mode */
+--primary-color: #2e7d32
+--bg-primary: #ffffff
+--text-primary: #333333
+
+/* Dark Mode */
+--primary-color: #4caf50
+--bg-primary: #121212
+--text-primary: #ffffff
+```
+
+## 📋 Available Scripts
 
 In the project directory, you can run:
 

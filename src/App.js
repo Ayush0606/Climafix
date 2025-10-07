@@ -1,24 +1,27 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import { ThemeProvider } from './contexts/ThemeContext';
+import Header from './components/Header';
+import HeroSection from './components/HeroSection';
+import Gallery from './components/Gallery';
+import SocialShare from './components/SocialShare';
+import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <ThemeProvider>
+      <div className="App">
+        <Header />
+        <main>
+          <HeroSection />
+          <Gallery />
+          <div className="container">
+            <SocialShare />
+          </div>
+        </main>
+        <Footer />
+      </div>
+    </ThemeProvider>
   );
 }
 
